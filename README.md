@@ -1,0 +1,1 @@
+Realm Render is a standalone Rust library for drawing 2D games with wgpu and winit. It batches shapes, sprites, and bitmap text into world and HUD layers, collects keyboard and mouse input, and can render a frame directly to a PNG.

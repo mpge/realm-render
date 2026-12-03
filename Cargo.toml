@@ -1,0 +1,20 @@
+[package]
+name = "realm-render"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT"
+description = "A standalone batched 2D renderer with window input and offscreen PNG output"
+repository = "https://github.com/mpge/realm-render"
+homepage = "https://realm.mpge.dev"
+
+[dependencies]
+bytemuck = { version = "1", features = ["derive"] }
+font8x8 = "0.3"
+glam = "0.34"
+png = "0.18"
+pollster = "0.4"
+tempfile = "3"
+thiserror = "2"
+wgpu = "30"
+winit = "0.30"
